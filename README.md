@@ -1,57 +1,54 @@
-## 👋 About Section
 
-### Hi there! I'm Jose Antonio Menossi, fullstack developer passionate in finding new inovative solutions
-### Right now I'm studying Backend Developement and Data Engineering 🖥️🛠️
+# Hi, I'm Jose Antonio Menossi 👋
 
-## 🎯 Tech Stack  
+Software Engineer from Brazil focused on backend development, 
+data-intensive applications, and production reliability.
 
-### 💻 Languages  
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,cs,c" height="40"/>
+I work with scalable backend services, database performance, 
+data pipelines, infrastructure, and observability, with experience 
+across the full software development lifecycle.
+
+Computer Engineering at UTFPR.
+
+## Technical Interests
+
+- Distributed Systems
+- Software Architecture
+- Database Internals & Performance
+- Data Engineering
+- Infrastructure & Observability
+- Applied Artificial Intelligence
+
+## Tech Stack
+
+### Languages
+[![Languages](https://skillicons.dev/icons?i=ts,js,python,c,cs)](https://skillicons.dev)
+
+### Backend & Messaging
+[![Backend](https://skillicons.dev/icons?i=nodejs,nestjs,express,redis)](https://skillicons.dev)
+
+### Databases & Data Engineering
+
+![Databases](https://go-skill-icons.vercel.app/api/icons?i=postgres,mongodb,clickhouse)
+
+### Infrastructure & Observability
+[![Infrastructure](https://skillicons.dev/icons?i=docker,linux,nginx,githubactions,prometheus,grafana)](https://skillicons.dev)
+
+### Frontend
+[![Frontend](https://skillicons.dev/icons?i=vue,react,vite,html,css)](https://skillicons.dev)
+
+## GitHub Activity
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MenossiJose&theme=github_dark" />
 </div>
 
-### ⚙️ Back-end & Frameworks  
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,django" height="40"/>
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MenossiJose&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MenossiJose&theme=github_dark" />
 </div>
 
-### 🌐 Front-end  
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,vue,vite" height="40"/>
-</div>
+## Connect with me
 
-### 🗄 Database
-<div align="left">
-  <img
-src="https://skillicons.dev/icons?i=postgres,mongodb" height="40"/>
-</div>
-
-### 🛠️ Tools  
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,visualstudio,pycharm" height="40"/>
-</div>
-
-### 📦 Containers  
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes" height="40"/>
-</div>
-
-### 🎨 UX/UI  
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=figma" height="40"/>
-</div>
-
-## 📊 GitHub Stats  
-<div align="center" display>
-  <img width="400rem" src="https://github-readme-stats.vercel.app/api?username=MenossiJose&theme=synthwave&hide_rank=false" />
-  <br>
-  <img width="400rem" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MenossiJose&langs_count=8&theme=synthwave&layout=donut" />
-</div>
-
-## 🌐 Linkedin
-
-<a href="https://www.linkedin.com/in/jose-antonio-menossi/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jose-antonio-menossi/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jantoniomenossi@gmail.com)
